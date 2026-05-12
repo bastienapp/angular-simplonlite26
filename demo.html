@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section id="main-section">
+        <h3>Titre le l'élément</h3>
+        <p id="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos enim dolor adipisci quis alias, optio corporis quasi labore sit provident? Dicta, neque reiciendis voluptate dolorem numquam earum officiis error ea!</p>
+    </section>
+    <script>
+        document.getElementById('description').textContent = "Description chargée à partir de JavaScript";
+        const list = document.createElement('ul');
+        const li = document.createElement('li');
+        li.textContent = "Afficher une liste";
+        list.append(li);
+        document.getElementById('main-section').appendChild(list);
+    </script>
+</body>
+</html>
